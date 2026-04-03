@@ -1,0 +1,5 @@
+# requirements.txt
+Flask==2.3.3
+requests==2.31.0
+pybit==3.2.1
+python-dotenv==1.0.0

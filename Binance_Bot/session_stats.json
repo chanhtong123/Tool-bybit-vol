@@ -1,0 +1,308 @@
+{
+  "start_time": "2026-01-06T10:54:19.133592",
+  "initial_balance": 1000.3411861,
+  "current_balance": 1010.4928519099998,
+  "positions": {
+    "BTCUSDT": [
+      {
+        "id": "BTCUSDT_Buy_1767674367",
+        "symbol": "BTCUSDT",
+        "side": "Buy",
+        "qty": 0.01,
+        "entry_price": 93819.0,
+        "entry_time": "2026-01-06T11:39:27.980629",
+        "entry_fee": 0.5160045000000001,
+        "status": "open"
+      },
+      {
+        "id": "BTCUSDT_Buy_1767675578",
+        "symbol": "BTCUSDT",
+        "side": "Buy",
+        "qty": 0.01,
+        "entry_price": 93756.1,
+        "entry_time": "2026-01-06T11:59:38.499002",
+        "entry_fee": 0.51565855,
+        "status": "open"
+      },
+      {
+        "id": "BTCUSDT_Sell_1767687350",
+        "symbol": "BTCUSDT",
+        "side": "Sell",
+        "cci_type": "CCI7",
+        "qty": 1,
+        "entry_price": 65000.5,
+        "entry_time": "2026-01-06T15:15:50.436021",
+        "entry_fee": 35.750275,
+        "status": "open"
+      }
+    ],
+    "LINKUSDT": [
+      {
+        "id": "LINKUSDT_Sell_1767675544",
+        "symbol": "LINKUSDT",
+        "side": "Sell",
+        "qty": 72.0,
+        "entry_price": 13.845,
+        "entry_time": "2026-01-06T11:59:04.493051",
+        "entry_fee": 0.548262,
+        "status": "open"
+      }
+    ]
+  },
+  "closed_positions": [
+    {
+      "id": "SOLUSDT_Buy_1767672023",
+      "symbol": "SOLUSDT",
+      "side": "Buy",
+      "qty": 1,
+      "entry_price": 138.26,
+      "exit_price": 138.44,
+      "pnl": 0.18000000000000682,
+      "total_fees": 0.15218500000000001
+    },
+    {
+      "id": "ETHUSDT_Buy_1767671712",
+      "symbol": "ETHUSDT",
+      "side": "Buy",
+      "qty": 0.31,
+      "entry_price": 3221.43,
+      "exit_price": 3224.64,
+      "pnl": 0.9951000000000113,
+      "total_fees": 1.099054935
+    },
+    {
+      "id": "ETHUSDT_Buy_1767672229",
+      "symbol": "ETHUSDT",
+      "side": "Buy",
+      "qty": 0.31,
+      "entry_price": 3221.84,
+      "exit_price": 3224.46,
+      "pnl": 0.8121999999999662,
+      "total_fees": 1.09909415
+    },
+    {
+      "id": "BTCUSDT_Buy_1767672229",
+      "symbol": "BTCUSDT",
+      "side": "Buy",
+      "qty": 0.01,
+      "entry_price": 93687.5,
+      "exit_price": 93779.4,
+      "pnl": 0.9189999999999419,
+      "total_fees": 1.0310679500000002
+    },
+    {
+      "id": "SOLUSDT_Buy_1767672221",
+      "symbol": "SOLUSDT",
+      "side": "Buy",
+      "qty": 1,
+      "entry_price": 138.2,
+      "exit_price": 138.37,
+      "pnl": 0.17000000000001592,
+      "total_fees": 0.1521135
+    },
+    {
+      "id": "LINKUSDT_Buy_1767671712",
+      "symbol": "LINKUSDT",
+      "side": "Buy",
+      "qty": 72.0,
+      "entry_price": 13.783,
+      "exit_price": 13.818,
+      "pnl": 2.5200000000000102,
+      "total_fees": 1.0929996000000002
+    },
+    {
+      "id": "ETHUSDT_Sell_1767673096",
+      "symbol": "ETHUSDT",
+      "side": "Sell",
+      "qty": 0.3,
+      "entry_price": 3228.54,
+      "exit_price": 3224.73,
+      "pnl": 1.1429999999999836,
+      "total_fees": 1.06478955
+    },
+    {
+      "id": "LINKUSDT_Sell_1767673307",
+      "symbol": "LINKUSDT",
+      "side": "Sell",
+      "qty": 72.0,
+      "entry_price": 13.831,
+      "exit_price": 13.795,
+      "pnl": 2.5919999999999703,
+      "total_fees": 1.0939896
+    },
+    {
+      "id": "SOLUSDT_Sell_1767672777",
+      "symbol": "SOLUSDT",
+      "side": "Sell",
+      "qty": 1,
+      "entry_price": 138.46,
+      "exit_price": 138.51,
+      "pnl": -0.04999999999998295,
+      "total_fees": 0.1523335
+    },
+    {
+      "id": "SOLUSDT_Buy_1767673713",
+      "symbol": "SOLUSDT",
+      "side": "Buy",
+      "qty": 1,
+      "entry_price": 138.52,
+      "exit_price": 138.54,
+      "pnl": 0.01999999999998181,
+      "total_fees": 0.152383
+    },
+    {
+      "id": "ETHUSDT_Buy_1767673595",
+      "symbol": "ETHUSDT",
+      "side": "Buy",
+      "qty": 0.31,
+      "entry_price": 3224.4,
+      "exit_price": 3226.36,
+      "pnl": 0.6076000000000112,
+      "total_fees": 1.0998545800000001
+    },
+    {
+      "id": "SOLUSDT_Sell_1767673776",
+      "symbol": "SOLUSDT",
+      "side": "Sell",
+      "qty": 1,
+      "entry_price": 138.55,
+      "exit_price": 138.72,
+      "pnl": -0.1699999999999875,
+      "total_fees": 0.1524985
+    },
+    {
+      "id": "LINKUSDT_Buy_1767673602",
+      "symbol": "LINKUSDT",
+      "side": "Buy",
+      "qty": 72.0,
+      "entry_price": 13.804,
+      "exit_price": 13.824,
+      "pnl": 1.4399999999999693,
+      "total_fees": 1.0940688
+    },
+    {
+      "id": "ETHUSDT_Buy_1767674009",
+      "symbol": "ETHUSDT",
+      "side": "Buy",
+      "qty": 0.31,
+      "entry_price": 3225.25,
+      "exit_price": 3227.7,
+      "pnl": 0.7594999999999436,
+      "total_fees": 1.1002279750000001
+    },
+    {
+      "id": "BTCUSDT_Buy_1767673986",
+      "symbol": "BTCUSDT",
+      "side": "Buy",
+      "qty": 0.01,
+      "entry_price": 93798.3,
+      "exit_price": 93895.0,
+      "pnl": 0.9669999999999709,
+      "total_fees": 1.0323131500000002
+    },
+    {
+      "id": "SOLUSDT_Sell_1767674383",
+      "symbol": "SOLUSDT",
+      "side": "Sell",
+      "qty": 1,
+      "entry_price": 138.7,
+      "exit_price": 138.46,
+      "pnl": 0.23999999999998067,
+      "total_fees": 0.15243800000000002
+    },
+    {
+      "id": "LINKUSDT_Buy_1767679787",
+      "symbol": "LINKUSDT",
+      "side": "Buy",
+      "qty": 72.0,
+      "entry_price": 13.832,
+      "exit_price": 13.84,
+      "pnl": 0.5759999999999366,
+      "total_fees": 1.0958112
+    },
+    {
+      "id": "ETHUSDT_Buy_1767674368",
+      "symbol": "ETHUSDT",
+      "side": "Buy",
+      "qty": 0.3,
+      "entry_price": 3226.15,
+      "exit_price": 3221.26,
+      "pnl": -1.4669999999999617,
+      "total_fees": 1.06382265
+    },
+    {
+      "id": "SOLUSDT_Buy_1767675287",
+      "symbol": "SOLUSDT",
+      "side": "Buy",
+      "qty": 1,
+      "entry_price": 138.46,
+      "exit_price": 139.8446,
+      "pnl": 1.384600000000006
+    },
+    {
+      "id": "SOLUSDT_Buy_1767675545",
+      "symbol": "SOLUSDT",
+      "side": "Buy",
+      "qty": 1,
+      "entry_price": 138.39,
+      "exit_price": 139.7739,
+      "pnl": 1.3839000000000112
+    },
+    {
+      "id": "SOLUSDT_Buy_1767680134",
+      "symbol": "SOLUSDT",
+      "side": "Buy",
+      "qty": 1,
+      "entry_price": 139.14,
+      "exit_price": 140.5314,
+      "pnl": 1.3914000000000044
+    },
+    {
+      "id": "ETHUSDT_Buy_1767679802",
+      "symbol": "ETHUSDT",
+      "side": "Buy",
+      "qty": 0.31,
+      "entry_price": 3218.0,
+      "exit_price": 3250.18,
+      "pnl": 9.97579999999995
+    }
+  ],
+  "total_trades": 22,
+  "total_fees": 51.988709189999994,
+  "total_pnl": 26.39009999999974,
+  "symbol_stats": {
+    "ETHUSDT": {
+      "long_count": 6,
+      "short_count": 1,
+      "total_pnl": 2.8503999999999543,
+      "total_fees": 3.812830945
+    },
+    "LINKUSDT": {
+      "long_count": 3,
+      "short_count": 2,
+      "total_pnl": 7.127999999999886,
+      "total_fees": 2.7347760000000005
+    },
+    "SOLUSDT": {
+      "long_count": 6,
+      "short_count": 3,
+      "total_pnl": 0.3900000000000148,
+      "total_fees": 0.533115
+    },
+    "BTCUSDT": {
+      "long_count": 4,
+      "short_count": 1,
+      "total_pnl": 1.8859999999999126,
+      "total_fees": 1.5474904500000002,
+      "trades": [
+        {
+          "type": "entry",
+          "time": "2026-01-06T15:15:50.436021",
+          "price": 65000.5,
+          "fee": 35.750275,
+          "cci_type": "CCI7"
+        }
+      ]
+    }
+  }
+}

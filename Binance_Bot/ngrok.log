@@ -1,0 +1,18 @@
+t=2026-01-06T15:51:22+0700 lvl=info msg="no configuration paths supplied"
+t=2026-01-06T15:51:22+0700 lvl=info msg="using configuration at default config path" path=C:\\Users\\chanh\\AppData\\Local/ngrok/ngrok.yml
+t=2026-01-06T15:51:22+0700 lvl=info msg="open config file" path=C:\\Users\\chanh\\AppData\\Local\\ngrok\\ngrok.yml err=nil
+t=2026-01-06T15:51:22+0700 lvl=info msg="FIPS 140 mode" enabled=false
+t=2026-01-06T15:51:22+0700 lvl=info msg="starting web service" obj=web addr=127.0.0.1:4040 allow_hosts=[]
+t=2026-01-06T15:51:22+0700 lvl=info msg="client session established" obj=tunnels.session
+t=2026-01-06T15:51:22+0700 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-01-06T15:51:23+0700 lvl=info msg="started tunnel" obj=tunnels name=command_line addr=http://localhost:9000 url=https://consequently-studied-milo.ngrok-free.dev
+t=2026-01-06T15:51:34+0700 lvl=warn msg="failed to open private leg" id=35feac65bed9 privaddr=localhost:9000 err="dial tcp [::1]:9000: connectex: No connection could be made because the target machine actively refused it."
+t=2026-01-06T15:51:51+0700 lvl=warn msg="failed to open private leg" id=ad3320a268d7 privaddr=localhost:9000 err="dial tcp [::1]:9000: connectex: No connection could be made because the target machine actively refused it."
+t=2026-01-06T15:52:44+0700 lvl=warn msg="failed to open private leg" id=61876d8977a0 privaddr=localhost:9000 err="dial tcp [::1]:9000: connectex: No connection could be made because the target machine actively refused it."
+t=2026-01-06T15:52:49+0700 lvl=warn msg="failed to open private leg" id=0ca1848b70a8 privaddr=localhost:9000 err="dial tcp [::1]:9000: connectex: No connection could be made because the target machine actively refused it."
+t=2026-01-06T15:52:55+0700 lvl=warn msg="failed to open private leg" id=064b231a7e4d privaddr=localhost:9000 err="dial tcp [::1]:9000: connectex: No connection could be made because the target machine actively refused it."
+t=2026-01-06T15:53:00+0700 lvl=warn msg="failed to open private leg" id=1a1be494998d privaddr=localhost:9000 err="dial tcp [::1]:9000: connectex: No connection could be made because the target machine actively refused it."
+t=2026-01-06T15:53:08+0700 lvl=info msg="received stop request" obj=app stopReq="{err:<nil> restart:false}"
+t=2026-01-06T15:53:08+0700 lvl=info msg="session closing" obj=tunnels.session err=nil
+t=2026-01-06T15:53:08+0700 lvl=info msg="accept failed" obj=tunnels.session obj=csess id=d0be43efddb9 err="reconnecting session closed"
+t=2026-01-06T15:53:08+0700 lvl=info msg="no more state changes" obj=tunnels.session

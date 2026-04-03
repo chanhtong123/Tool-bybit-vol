@@ -1,0 +1,52 @@
+Traceback (most recent call last):
+  File "C:\Download\Binance_Bot\server.py", line 240, in <module>
+    tracker = SimpleTracker()
+  File "C:\Download\Binance_Bot\server.py", line 108, in __init__
+    print(f"\U0001f4ca SimpleTracker created at {self.start_time}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\chanh\AppData\Local\Programs\Python\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f4ca' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Download\Binance_Bot\server.py", line 240, in <module>
+    tracker = SimpleTracker()
+  File "C:\Download\Binance_Bot\server.py", line 108, in __init__
+    print(f"\U0001f4ca SimpleTracker created at {self.start_time}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\chanh\AppData\Local\Programs\Python\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f4ca' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Download\Binance_Bot\server.py", line 18, in <module>
+    print(f"\U0001f527 Path setup:")
+    ~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\chanh\AppData\Local\Programs\Python\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f527' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Download\Binance_Bot\server.py", line 18, in <module>
+    print(f"\U0001f527 Path setup:")
+    ~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\chanh\AppData\Local\Programs\Python\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f527' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Download\Binance_Bot\server.py", line 18, in <module>
+    print(f"\U0001f527 Path setup:")
+    ~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\chanh\AppData\Local\Programs\Python\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f527' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Download\Binance_Bot\server.py", line 18, in <module>
+    print(f"\U0001f527 Path setup:")
+    ~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\chanh\AppData\Local\Programs\Python\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f527' in position 0: character maps to <undefined>

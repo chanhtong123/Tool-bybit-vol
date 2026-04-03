@@ -1,0 +1,19 @@
+{
+  "server": {
+    "pid": 27068,
+    "name": "Webhook Server",
+    "command": "C:\\Users\\chanh\\AppData\\Local\\Programs\\Python\\Python314\\python.exe server.py",
+    "start_time": "2026-01-06T15:52:01.627346",
+    "log_file": "server.log",
+    "status": "stopped",
+    "stop_time": "2026-01-06T15:53:06.156941"
+  },
+  "ngrok": {
+    "pid": 15704,
+    "name": "Ngrok Tunnel",
+    "command": "ngrok.exe http 9000 --log=stdout",
+    "start_time": "2026-01-06T15:51:22.338173",
+    "log_file": "ngrok.log",
+    "status": "running"
+  }
+}
