@@ -4,8 +4,8 @@ import hashlib
 import hmac
 import json
 
-API_KEY = "dJP4hh7PaeUsIifMkt"
-API_SECRET = "c4efOfJOEa2CpOJUoms6KcWzZFX9G12jnIKJ"
+API_KEY = ""
+API_SECRET = ""
 BASE_URL = "https://api-demo.bybit.com"
 
 def tao_chu_ky(secret, timestamp, recv_window, payload_string=""):
