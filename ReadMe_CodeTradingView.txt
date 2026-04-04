@@ -1,0 +1,1 @@
+Cần phải setting thêm điều kiện ở phần Alerts Tradingview nữa
