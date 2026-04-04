@@ -1,6 +1,6 @@
 # config.py
-BYBIT_API_KEY = "NrW3AFwAzWQLNWDdLL"
-BYBIT_API_SECRET = "ILHihzKvoNXDZGv4wzaPjEExkMKNj93u6zZB"
+BYBIT_API_KEY = ""
+BYBIT_API_SECRET = ""
 
 USE_TESTNET = True
 BASE_URL = "https://api-demo.bybit.com" if USE_TESTNET else "https://api.bybit.com"
