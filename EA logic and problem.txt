@@ -1,0 +1,78 @@
+EA CCI MQL4
+
+
++ Input:
+- Time frame : H4, D1
+- Symbol : XAU/USD, GBP/USD, EURUSD.
+- SL:
+- TP:
+- Emtry:
+
++ Description:
+Indicator Woodies CCI : đo vận tốc của giá (7-14)
++ Xem khung H1, H4, D1
++ Đường nhanh: xanh lá cây
++ Đường chậm: đỏ
+
+- Đường đỏ vượt lên trên mốc 200. Đường giá sẽ tiếp tục tăng lên, nhưng tốc độ sẽ giảm, khi đường đỏ vượt lên qua mốc 200.
+- Khi CCI đỏ quay đầu gần chạm 100. Thì giá quay đầu xu hướng giảm.
+=> CCI đỏ vượt lên trên 200, quay chạm 100 : Xu hướng tạo đỉnh tại đó . Giá sẽ quay đầu.
+* Dấu hiệu nhận biết: đường xanh đường đỏ song song đi lên.
+Note: Sẽ có tín hiệu nhiễu.
+- Ngược lại với với mốc - 200
+
++ Tình huống:
+- Đã xác định điểm vào, vào lệnh
+*TH1:
++ Giá chạy trailling theo giá => Giá quay đầu => Cắt SL dương
+
+*TH2:
++ Giá chạy, tín hiệu CCI nhiễu, đường nhanh và đường chậm quay đầu => cắt lỗ khi đường nhanh và đường chậm chạm mốc 150(-150).
+
+*TH3:
++ Giá chạy, đường nhanh và đường chậm quay đầu, nhồi lệnh tại khi đạt điểm, pips, hoặc các mốc quan trọng.
+
+
+- Nên dùng trailling để ăn trọn con sóng.
+
+
++ Sẽ có update version
+
+
+
+
+
+Note: Có vẻ như MQL4 không có Indicator Woodies CCI , mà chỉ có CCI
+Chỉ có dữ liệu ở tradingview.
+
+Giải pháp: Tạo một indicator với dữ liệu Tradingview ( bỏ vào thư mục Indicator )
+=> Viết EA CCI sau đó gọi indicator để móc nối.
+
+
+
+
+Cụ thể các thông số:
+
+
+
+Khoảng thời gian: Điều này đề cập đến số khoảng thời gian được sử dụng để tính toán CCI. Giá trị mặc định là 14, nhưng các nhà giao dịch có thể điều chỉnh giá trị này tùy thuộc vào khung thời gian họ đang giao dịch.
+
+Offset: Đây là một tham số tùy chọn có thể được sử dụng để điều chỉnh dòng CCI lên hoặc xuống trên biểu đồ. Một số nhà giao dịch có thể sử dụng điều này để giúp xác định các mức hỗ trợ và kháng cự chính.
+
+SMA: Đây là loại đường trung bình động được sử dụng để tính CCI. Mặc định là đường trung bình động đơn giản, nhưng các nhà giao dịch cũng có thể sử dụng đường trung bình động hàm mũ.
+
+Kênh: Đây là một tham số tùy chọn có thể được sử dụng để vẽ hai đường ngang trên biểu đồ, biểu thị các mức hỗ trợ và kháng cự chính. Các dòng này thường được đặt ở +100 và -100.
+
+Turbo CCI: Đây là một tham số tùy chọn có thể được sử dụng để giúp xác định các cơ hội giao dịch ngắn hạn. Nó liên quan đến việc sử dụng một khoảng thời gian ngắn hơn để tính toán CCI, chẳng hạn như 6 hoặc 8 khoảng thời gian.
+
+
+
+Period, Offset , SMA, Channel, Turbo CCI.
+
+Các thông số cần ad vào là: 200 , -200, 100, -100. Vùng quá bán , quá mua.
+
+
+- Vấn đề code cũ đang gặp phải, CCI nó nhảy liên tục nên nếu chưa đóng cci mà thực thi lệnh tên sẽ có xác xuất sai. Code script tradingview chưa xử lý đúng nhiều điều kiện.
+
+
+
